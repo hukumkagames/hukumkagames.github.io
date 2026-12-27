@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HukumkaGames</title>
-<meta name="description" content="HukumkaGames — mobile games. SkyHop: Летающие острова.">
+<title>SkyHop: 3D Platformer · HukumkaGames</title>
+<meta name="description" content="SkyHop is a 3D platformer for Android. Jump between floating islands, rescue stolen eggs and battle bosses across 167 levels in six worlds.">
 <style>
   :root { --bg: #f4f7fb; --card: #ffffff; --text: #1d2430; --muted: #5b6676; --accent: #e0731b; --line: #dde3ec; }
   @media (prefers-color-scheme: dark) {
@@ -19,6 +19,9 @@
   .lead { color: var(--muted); margin-bottom: 28px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 28px; }
   a { color: var(--accent); }
+  .stores { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+  .stores a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border-radius: 12px; background: var(--text); color: var(--card); text-decoration: none; font-weight: 600; }
+  .stores a:hover, .stores a:focus-visible { text-decoration: underline; }
   .links a { display: inline-block; margin-right: 16px; }
   footer { color: var(--muted); font-size: 15px; }
 </style>
@@ -29,9 +32,15 @@
   <p class="lead">Mobile games · Мобильные игры</p>
 
   <section class="card">
-    <h2>SkyHop: Летающие острова</h2>
-    <p>A little chick hops up a spiral of flying islands: dash, dive, six worlds and bosses.</p>
-    <p lang="ru">Цыплёнок прыгает по летающим островам: рывок, пике, шесть миров и боссы.</p>
+    <h2>SkyHop: 3D Platformer</h2>
+    <p>Guide a little chick up a spiral of floating islands before the water catches up. Dash across gaps, dive through obstacles and rescue the stolen eggs in 167 levels across six worlds.</p>
+    <h2 lang="ru">Скайхоп: 3D-платформер</h2>
+    <p lang="ru">Помоги цыплёнку обогнать поднимающуюся воду и вернуть похищенные яйца. Прыгай по летающим островам, преодолевай пропасти рывком и побеждай боссов на 167 уровнях в шести мирах.</p>
+    <nav class="stores" aria-label="Download SkyHop for Android / Скачать Скайхоп для Android">
+      <a href="https://play.google.com/store/apps/details?id=hukumkagames.skyhop">Google Play</a>
+      <a href="https://www.rustore.ru/catalog/app/hukumkagames.skyhop">RuStore</a>
+      <a href="https://appgallery.huawei.com/app/C119979077">AppGallery</a>
+    </nav>
     <p class="links">
       <a href="skyhop/privacy/">Privacy Policy</a>
       <a href="skyhop/privacy/#ru" lang="ru">Политика конфиденциальности</a>
